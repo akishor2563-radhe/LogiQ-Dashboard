@@ -268,7 +268,7 @@ def load_all_data():
         "clients": "05_enterprise_clients_final_updated.csv",
         "routes": "06_freight_routes_Final.csv",
         "shipments": "07_Updated_Shipment_Manifest_Clean.csv",
-        "parcels": "08_clean_fact_parcel_13cols.csv",
+        "parcels": "clean_fact_parcel_13cols.zip",
         "invoices": "09_freight_invoices_filled.csv",
         "telemetry": "10_hub_scan_telemetry Cleaned.csv",
     }
